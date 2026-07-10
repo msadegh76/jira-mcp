@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+
+# Environment (contains live API token — never commit)
+.env
+
+# Logs
+*.log
+
+
+*node_modules/
